@@ -27,6 +27,7 @@ To transform direction, convert it into current portal local space, mirror by X 
 To transform location, convert it into current portal local space with mirrored X and Y axes, and convert into world space from target portal.
 
 Here is basic portals functions:
+
 **PortalConvertDirection** - converts specified direction vector from current to target portal.
 
 ![pfb_01.jpg](https://github.com/redcatbox/Portals/blob/pictures/pfb_01.jpg)
@@ -218,19 +219,25 @@ To avoid this, you can convert object velocity and try to apply it as new veloci
 # Related Links
 
 Narbacular Drop - Technical Design Document - DigiPen
+
 [https://www.digipen.edu/fileadmin/website_data/gallery/game_websites/NarbacularDrop/documents/narbacular_drop_technical_design_document.pdf](https://www.digipen.edu/fileadmin/website_data/gallery/game_websites/NarbacularDrop/documents/narbacular_drop_technical_design_document.pdf)
 
 Non Euclidean Room – Postmortem
+
 [http://ludumdare.com/compo/2016/12/23/non-euclidean-room-postmortem/](http://ludumdare.com/compo/2016/12/23/non-euclidean-room-postmortem/)
 
 [PLUGIN] Free Portal Mechanics by FTC
+
 [https://forums.unrealengine.com/community/released-projects/119134-free-portal-mechanics](https://forums.unrealengine.com/community/released-projects/119134-free-portal-mechanics)
 
 Unreal Engine 4 Seamless Portal by Skjolbir
+
 [https://www.youtube.com/watch?v=j7rYvPtuEFg](https://www.youtube.com/watch?v=j7rYvPtuEFg)
 
 Rendering recursive portals with OpenGL
+
 [http://th0mas.nl/2013/05/19/rendering-recursive-portals-with-opengl/](http://th0mas.nl/2013/05/19/rendering-recursive-portals-with-opengl/)
 
 OpenGL Programming/Mini-Portal Recursive
+
 [https://en.wikibooks.org/wiki/OpenGL_Programming/Mini-Portal_Recursive](https://en.wikibooks.org/wiki/OpenGL_Programming/Mini-Portal_Recursive)
