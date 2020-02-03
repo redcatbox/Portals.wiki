@@ -230,14 +230,18 @@ To avoid this, you can convert object velocity and try to apply it as new veloci
 
 [https://forums.unrealengine.com/community/released-projects/119134-free-portal-mechanics](https://forums.unrealengine.com/community/released-projects/119134-free-portal-mechanics)
 
-4. Unreal Engine 4 Seamless Portal by Skjolbir
+4. Creating seamless Portals in Unreal Engine 4 by Froyok
+
+[https://www.froyok.fr/blog/2019-03-creating-seamless-portals-in-unreal-engine-4](https://www.froyok.fr/blog/2019-03-creating-seamless-portals-in-unreal-engine-4)
+
+5. Unreal Engine 4 Seamless Portal by Skjolbir
 
 [https://www.youtube.com/watch?v=j7rYvPtuEFg](https://www.youtube.com/watch?v=j7rYvPtuEFg)
 
-5. Rendering recursive portals with OpenGL
+6. Rendering recursive portals with OpenGL
 
 [http://th0mas.nl/2013/05/19/rendering-recursive-portals-with-opengl/](http://th0mas.nl/2013/05/19/rendering-recursive-portals-with-opengl/)
 
-6. OpenGL Programming/Mini-Portal Recursive
+7. OpenGL Programming/Mini-Portal Recursive
 
 [https://en.wikibooks.org/wiki/OpenGL_Programming/Mini-Portal_Recursive](https://en.wikibooks.org/wiki/OpenGL_Programming/Mini-Portal_Recursive)
