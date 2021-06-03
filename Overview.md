@@ -159,7 +159,7 @@ This is what you will get in this case:
 It looks like portal from another pair calculates its view in wrong way.
 Yes, it’s because portals uses player’s camera world coordinates to calculate their view, and it means that with this setup portals can be seen only through player’s camera camera. Portals doesn’t know that you look at them through other portals or cameras.
 Well, I think there is nothing impossible with programming, and you can implement how to set any other camera you want to calculate portal view from, for some specific situations.
-But, as you can see on picture - it is possible to see violet portal through the player’s camera and some other portal at the same time:
+But, as you can see on picture - it is possible to see violet portal through the player’s camera and some other portal at the same time.
 
 5. Light cannot pass through portal, and lit meshes will look different during passing. And there is no good way to fix that. You can try some fake lightning, or custom lightning model, or even light source attached to mesh with specific lightning channels.
 
